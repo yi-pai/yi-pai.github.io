@@ -385,6 +385,10 @@ h1 {
   color: var(--ink-soft);
 }
 
+.ambition-copy {
+  margin-top: 22px;
+}
+
 .section-ink .section-copy,
 .section-ink p { color: var(--ivory-dim); }
 
@@ -479,24 +483,8 @@ h1 {
 
 .research-layout .text-link { color: var(--gold); }
 
-.tag-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin: 18px 0;
-}
-
-.tag {
-  border: 1px solid rgba(203, 184, 146, 0.35);
-  padding: 4px 8px;
-  color: var(--gold);
-  font-family: var(--mono);
-  font-size: 0.72rem;
-}
-
-.disclaimer {
-  color: #cbbfae;
-  font-size: 0.95rem;
+.research-layout p + p {
+  margin-top: 18px;
 }
 
 .roles {
