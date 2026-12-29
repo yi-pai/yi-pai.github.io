@@ -4,4 +4,4 @@ Static company site for [balance-star.com](https://balance-star.com), served by 
 
 Contact links are set in `assets/js/config.js`.
 
-Natural landscape photographs of Taichung and nearby central Taiwan are stored locally and credited in the site footer.
+Natural landscape photographs of Taichung and central Taiwan are stored locally and credited in the site footer. Sun Moon Lake is the featured landscape.
