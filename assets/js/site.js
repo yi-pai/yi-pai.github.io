@@ -11,9 +11,6 @@
   document.querySelectorAll("[data-founder-github]").forEach(function (el) {
     el.setAttribute("href", site.founderGithub || "https://github.com/yi-pai");
   });
-  document.querySelectorAll("[data-research]").forEach(function (el) {
-    el.setAttribute("href", site.researchUrl || "https://github.com/yi-pai/dynamic-lvr-fee-hook");
-  });
 
   var toggle = document.querySelector(".nav-toggle");
   var nav = document.querySelector("#site-nav");
