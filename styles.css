@@ -468,6 +468,17 @@ h1 {
 
 .method-row p { margin: 0; }
 
+.method-library {
+  margin: 28px 0 0;
+  max-width: 42rem;
+  color: var(--ink-soft);
+}
+
+.method-library .text-link {
+  color: var(--ink);
+  line-height: 1.45;
+}
+
 .work-portrait {
   margin: 28px 0 0;
   position: sticky;
@@ -614,6 +625,7 @@ h1 {
   line-height: 1.55;
 }
 
+.footer-inner a,
 .credits a { color: var(--gold); }
 
 .reveal { opacity: 1; transform: none; }
