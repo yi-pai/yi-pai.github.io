@@ -4,4 +4,4 @@ Static company site for [balance-star.com](https://balance-star.com), served by 
 
 Contact links are set in `assets/js/config.js`.
 
-Taichung photographs are stored locally and credited in the site footer.
+Natural landscape photographs of Taichung and nearby central Taiwan are stored locally and credited in the site footer.
