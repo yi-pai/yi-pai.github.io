@@ -1,6 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Balance Star">
-  <rect width="64" height="64" fill="#07090c"/>
-  <path d="M8 22h48M8 32h48M8 42h48M22 8v48M32 8v48M42 8v48" stroke="#8aa4bc" stroke-opacity=".28" stroke-width="1"/>
-  <circle cx="32" cy="32" r="11" fill="#f4f7fa"/>
-  <circle cx="28.5" cy="28.2" r="3.2" fill="#ffffff" fill-opacity=".55"/>
+  <rect width="64" height="64" rx="14" fill="#08111d"/>
+  <path d="M32 12v10" stroke="#D4B483" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M14 24h36" stroke="#E8EEF4" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M18 24 13 38h10L18 24Zm28 0-5 14h10L46 24Z" fill="none" stroke="#D4B483" stroke-width="2.1" stroke-linejoin="round"/>
+  <circle cx="32" cy="11.5" r="2.4" fill="#D4B483"/>
+  <path d="M32 42v10M26 52h12" stroke="#E8EEF4" stroke-width="2.2" stroke-linecap="round"/>
 </svg>
