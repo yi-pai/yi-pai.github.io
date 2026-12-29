@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <script>document.documentElement.classList.add("js");</script>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Balance Star — Independent DeFi security auditing</title>
+    <meta name="description" content="Balance Star is a newly founded independent DeFi security auditing firm in Taichung, Taiwan. Reviews of AMMs, Uniswap v4 hooks, ERC-4626 vaults, and oracle/lending systems. Hiring remote security researchers and protocol engineers.">
+    <link rel="canonical" href="https://balance-star.com/">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Balance Star">
+    <meta property="og:title" content="Balance Star — Independent DeFi security auditing">
+    <meta property="og:description" content="Independent DeFi security auditing for AMMs, Uniswap v4 hooks, ERC-4626 vaults, and oracle/lending systems. Hiring remote researchers and protocol engineers.">
+    <meta property="og:url" content="https://balance-star.com/">
+    <meta property="og:image" content="https://balance-star.com/assets/img/go-board.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Balance Star — Independent DeFi security auditing">
+    <meta name="twitter:description" content="Independent DeFi security auditing. Hiring remote security researchers and protocol engineers.">
+    <meta name="twitter:image" content="https://balance-star.com/assets/img/go-board.jpg">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <header class="site-header">
+      <div class="wrap header-inner">
+        <a class="brand" href="#intro">
+          <span class="brand-mark" aria-hidden="true"></span>
+          Balance Star
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+          <span aria-hidden="true"></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="#review">What we review</a>
+          <a href="#method">How we work</a>
+          <a href="#research">Research</a>
+          <a href="#careers">Careers</a>
+          <a href="#founder">Founder</a>
+          <a class="nav-cta" href="#contact">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero" id="intro">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="kicker">Independent DeFi security · Taichung, Taiwan</p>
+            <h1>A quieter standard for <em>protocol review</em>.</h1>
+            <p class="lede">Balance Star is a newly founded, independent DeFi security auditing firm. The current public focus is hiring remote security researchers and protocol engineers.</p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#careers">View open roles</a>
+              <a class="btn btn-ghost" href="#method">How we work</a>
+            </div>
+          </div>
+          <figure class="hero-visual">
+            <img src="assets/img/go-board.jpg" width="1500" height="500" alt="Dark Go board with a white stone, used as the visual reference for Balance Star.">
+            <figcaption class="hero-caption">Balance · one stone at a time</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section reveal" id="review">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">01 — Scope</p>
+            <div>
+              <h2>What we review</h2>
+              <p class="section-copy">The firm’s stated focus is concentrated on systems where accounting, pricing, and liquidity interact.</p>
+            </div>
+          </div>
+          <div class="card-grid">
+            <article class="card">
+              <h3>AMMs</h3>
+              <p>Automated market makers, including concentrated-liquidity designs and the accounting around swaps and liquidity positions.</p>
+            </article>
+            <article class="card">
+              <h3>Uniswap v4 hooks</h3>
+              <p>Hook permissions, callback ordering, fee overrides, and state that must stay isolated across swaps and transactions.</p>
+            </article>
+            <article class="card">
+              <h3>ERC-4626 vaults</h3>
+              <p>Share and asset accounting, rounding, and the invariants that keep deposits, withdrawals, and strategy state consistent.</p>
+            </article>
+            <article class="card">
+              <h3>Oracle and lending systems</h3>
+              <p>Price construction, freshness, collateral accounting, and the paths that connect oracle reads to lending actions.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="method">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">02 — Method</p>
+            <div>
+              <h2>How we work</h2>
+              <p class="section-copy">The founder publicly describes a review practice built from manual reading and executable checks.</p>
+            </div>
+          </div>
+          <div class="method-list">
+            <article class="method">
+              <div class="method-num">01</div>
+              <div>
+                <h3>Manual review</h3>
+                <p>Line-by-line reading of protocol code, with attention to state transitions, permissions, and economic edge cases.</p>
+              </div>
+            </article>
+            <article class="method">
+              <div class="method-num">02</div>
+              <div>
+                <h3>Foundry testing</h3>
+                <p>Executable tests around intended behavior, failure cases, and the properties a protocol claims to hold.</p>
+              </div>
+            </article>
+            <article class="method">
+              <div class="method-num">03</div>
+              <div>
+                <h3>Fuzzing</h3>
+                <p>Randomized inputs used to search for broken assumptions that fixed examples can miss.</p>
+              </div>
+            </article>
+            <article class="method">
+              <div class="method-num">04</div>
+              <div>
+                <h3>Invariant testing</h3>
+                <p>Stateful campaigns that check whether core properties continue to hold across sequences of calls.</p>
+              </div>
+            </article>
+            <article class="method">
+              <div class="method-num">05</div>
+              <div>
+                <h3>Halmos symbolic checks</h3>
+                <p>Symbolic execution used to examine selected properties beyond a finite set of concrete tests.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="research">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">03 — Research</p>
+            <div>
+              <h2>Public research</h2>
+              <p class="section-copy">One public repository is featured here. The founder labels it unaudited research code.</p>
+            </div>
+          </div>
+          <article class="research-card">
+            <div>
+              <h3>Dynamic LVR fee hook</h3>
+              <p>A Uniswap v4 dynamic fee hook that adjusts the LP fee using EWMA tick volatility, same-block flow tracking, and EIP-1153 transient storage. The stated aim is to mitigate LVR and toxic flow. It is research software and has not been audited.</p>
+              <div class="tag-row">
+                <span class="tag">Uniswap v4</span>
+                <span class="tag">EWMA tick volatility</span>
+                <span class="tag">Same-block flow</span>
+                <span class="tag">EIP-1153</span>
+                <span class="tag">Unaudited</span>
+              </div>
+              <p style="margin-top:22px">
+                <a class="btn btn-ghost" data-research href="https://github.com/yi-pai/dynamic-lvr-fee-hook">View the repository</a>
+              </p>
+            </div>
+            <aside class="research-aside">
+              <strong>Status</strong>
+              <p>Unaudited research code. Not production-ready, and not endorsed by Uniswap. The repository asks that it not be deployed with real funds without an independent audit.</p>
+            </aside>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="careers">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">04 — Careers</p>
+            <div>
+              <h2>Remote roles</h2>
+              <p class="section-copy">Balance Star is hiring remote security researchers and protocol engineers. Applications currently go to the founder on X.</p>
+            </div>
+          </div>
+          <div class="roles">
+            <article class="role">
+              <h3>Security researcher</h3>
+              <p>Remote role for people who review DeFi systems with manual analysis, Foundry tests, fuzzing, invariant testing, and symbolic checks.</p>
+              <a class="btn btn-primary" href="#contact">Apply via contact</a>
+            </article>
+            <article class="role">
+              <h3>Protocol engineer</h3>
+              <p>Remote role for people who design and implement protocol systems in the firm’s focus areas: AMMs, Uniswap v4 hooks, ERC-4626 vaults, and oracle/lending systems.</p>
+              <a class="btn btn-primary" href="#contact">Apply via contact</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section reveal" id="founder">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">05 — Founder</p>
+            <div>
+              <h2>Yi Pai</h2>
+              <p class="section-copy">Founder of Balance Star, based in Taichung, Taiwan.</p>
+            </div>
+          </div>
+          <article class="founder-card">
+            <p>Yi Pai founded Balance Star as an independent firm focused on DeFi security auditing. Public profiles describe work on smart contracts, AMMs, and on-chain infrastructure.</p>
+            <div class="founder-meta">
+              <span>Taichung, Taiwan</span>
+              <span>Founder, Balance Star</span>
+            </div>
+            <div class="founder-links">
+              <a class="btn btn-ghost" data-founder-x href="https://x.com/yi_pai2929">X · @yi_pai2929</a>
+              <a class="btn btn-ghost" data-founder-github href="https://github.com/yi-pai">GitHub · yi-pai</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal" id="contact">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-index">06 — Contact</p>
+            <div>
+              <h2>Write to the founder</h2>
+              <p class="section-copy">There is no site form and no published mailbox yet. Contact and applications currently go to the founder’s X profile.</p>
+            </div>
+          </div>
+          <article class="contact-card">
+            <p>For hiring notes, research discussion, or audit inquiries, use the founder’s X profile.</p>
+            <div class="contact-actions" style="margin-top:20px">
+              <a class="btn btn-primary" data-contact href="https://x.com/yi_pai2929">Open X · @yi_pai2929</a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="wrap footer-inner">
+        <span>Balance Star · Independent DeFi security auditing</span>
+        <span>Taichung, Taiwan</span>
+      </div>
+    </footer>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/site.js"></script>
+  </body>
+</html>
