@@ -10,8 +10,8 @@
     </script>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Balance Star — Independent security and protocol engineering</title>
-    <meta name="description" content="Balance Star is an independent security and protocol engineering firm for the next generation of on-chain systems. Current work covers exchanges, vaults, lending, and oracles. Founder and CEO: Yi Pai.">
+    <title>Balance Star — Building and securing DeFi protocols</title>
+    <meta name="description" content="Balance Star designs and develops DeFi protocols, and audits DeFi protocols, DEXs, and CEXs. Founder and CEO: Yi Pai.">
     <meta name="theme-color" content="#03050c">
     <link rel="canonical" href="https://balance-star.com/">
     <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -73,15 +73,12 @@
           <span aria-hidden="true"></span>
         </button>
         <nav class="nav" id="site-nav" aria-label="Primary">
-          <a href="#review">Work</a>
+          <a href="#services">Services</a>
           <a href="#research">Research</a>
-          <a href="#team">Team</a>
-          <a href="#headed">Expanding</a>
-          <a href="#method">Method</a>
+          <a href="#method">How we work</a>
+          <a href="#about">About</a>
           <a href="#careers">Careers</a>
-          <a href="#founder">CEO</a>
-          <a href="#contact">Contact</a>
-          <a class="btn btn-primary" href="/careers">Apply</a>
+          <a class="btn btn-primary" href="#contact">Contact</a>
         </nav>
       </div>
     </header>
@@ -98,30 +95,41 @@
         <div class="wrap hero-grid">
           <div class="hero-copy enter">
             <p class="kicker">Libra · Taichung · Independent firm</p>
-            <h1>Held in balance.</h1>
-            <p class="lede">Independent security and protocol engineering for on-chain systems.</p>
+            <h1>Building and securing DeFi protocols.</h1>
+            <p class="lede">We design and develop DeFi protocols, and we audit DeFi protocols, DEXs, and CEXs from an attacker's perspective.</p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="/careers">Apply for a role</a>
-              <a class="btn btn-on-dark" href="#founder">Meet the CEO</a>
+              <a class="btn btn-primary" href="#contact">Discuss a project</a>
+              <a class="btn btn-on-dark" href="#research">View our work</a>
             </div>
-            <p class="hero-meta"><span>Exchanges, vaults, lending, oracles</span><span>Founder and CEO Yi Pai</span></p>
+            <p class="hero-meta"><span>Protocol engineering</span><span>Security auditing</span></p>
           </div>
         </div>
       </section>
 
-      <section class="section" id="review">
+      <section class="section" id="services">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="kicker">01 — Work</p>
-            <h2>What we review</h2>
-            <p class="section-copy">Current work covers four protocol types. For each one we read the accounting, write the checks, and send back findings a developer can reproduce.</p>
+            <p class="kicker">01 — Services</p>
+            <h2>Two practices</h2>
+            <p class="section-copy">Protocol engineering and security auditing sit side by side.</p>
+          </div>
+          <div class="practice-grid">
+            <article class="surface practice-card reveal">
+              <p class="kicker">Protocol engineering</p>
+              <h3>Design, build, and test</h3>
+              <p>We design, build, and test AMMs, Uniswap v4 hooks, vaults, and lending systems.</p>
+            </article>
+            <article class="surface practice-card reveal reveal-delay-1">
+              <p class="kicker">Security auditing</p>
+              <h3>Audit from an attacker's perspective</h3>
+              <p>We test DeFi protocols, DEXs, and CEXs for accounting, economic, and implementation flaws, and deliver reproducible findings and recommended fixes.</p>
+            </article>
           </div>
           <figure class="collab-banner reveal">
             <picture>
               <source type="image/webp" srcset="assets/img/collab-audit-800.webp 800w, assets/img/collab-audit-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 1160px">
-              <img src="assets/img/collab-audit.jpg" width="1280" height="720" alt="Illustrative scene of engineers in different rooms reviewing the same architecture diagram on their laptops." loading="lazy" decoding="async">
+              <img src="assets/img/collab-audit.jpg" width="1280" height="720" alt="Engineers in different rooms reviewing the same architecture diagram on their laptops." loading="lazy" decoding="async">
             </picture>
-            <figcaption>Illustrative scene of engineers reviewing the same design from different locations.</figcaption>
           </figure>
           <div class="case-list">
             <article class="surface case reveal">
@@ -160,7 +168,7 @@ function invariant_reservesMatchBalances() public view {
                 </dl>
               </div>
               <figure class="term" aria-label="Illustrative vault accounting check, not a client finding">
-                <figcaption><span>illustrative</span> vault.accounting</figcaption>
+                <figcaption><span>sketch</span> vault.accounting</figcaption>
                 <pre><code><span class="cmt">// Example check, not a client report</span>
 <span class="kw">invariant</span> shares_track_assets {
   previewRedeem(totalSupply) &lt;= totalAssets
@@ -183,7 +191,7 @@ function invariant_reservesMatchBalances() public view {
                 </dl>
               </div>
               <figure class="term" aria-label="Illustrative lending solvency check, not a client finding">
-                <figcaption><span>illustrative</span> lending.solvency</figcaption>
+                <figcaption><span>sketch</span> lending.solvency</figcaption>
                 <pre><code><span class="cmt">// Example check, not a client report</span>
 <span class="kw">invariant</span> account_stays_solvent {
   collateral_value * ltv &gt;= debt_value
@@ -206,7 +214,7 @@ function invariant_reservesMatchBalances() public view {
                 </dl>
               </div>
               <figure class="term" aria-label="Illustrative oracle freshness check, not a client finding">
-                <figcaption><span>illustrative</span> oracle.freshness</figcaption>
+                <figcaption><span>sketch</span> oracle.freshness</figcaption>
                 <pre><code><span class="cmt">// Example check, not a client report</span>
 <span class="kw">invariant</span> action_requires_fresh_price {
   price.updatedAt + maxAge &gt;= block.timestamp
@@ -224,136 +232,102 @@ function invariant_reservesMatchBalances() public view {
           <div class="section-head reveal">
             <p class="kicker">Research / Open source</p>
             <h2>Public repositories</h2>
-            <p class="section-copy">These are public GitHub repositories from Yi Pai. Descriptions below are taken from each repository.</p>
+            <p class="section-copy">Public GitHub repositories by founder Yi Pai.</p>
           </div>
           <div class="research-list">
             <article class="surface research-card reveal">
-              <p class="kicker">Uniswap v4</p>
+              <p class="kicker">Yi Pai · Uniswap v4</p>
               <h3><a href="https://github.com/yi-pai/dynamic-lvr-fee-hook">dynamic-lvr-fee-hook</a></h3>
               <p>Uniswap v4 dynamic fee hook mitigating LVR and toxic flow via EWMA tick volatility, same-block flow tracking, and EIP-1153 transient storage.</p>
-              <p class="research-note">The repository describes this as unaudited research software.</p>
+              <p class="research-note">Research software; unaudited</p>
             </article>
             <article class="surface research-card reveal reveal-delay-1">
-              <p class="kicker">Foundry</p>
+              <p class="kicker">Yi Pai · Foundry</p>
               <h3><a href="https://github.com/yi-pai/defi-security-pocs">defi-security-pocs</a></h3>
               <p>Foundry PoC and mitigation suite for EIP-1153 transient storage, ERC-4626 inflation, read-only reentrancy, and TWAP oracle manipulation.</p>
+              <p class="research-note">Reference suite, not a client audit</p>
             </article>
             <article class="surface research-card reveal reveal-delay-2">
-              <p class="kicker">Invariants</p>
+              <p class="kicker">Yi Pai · Invariants</p>
               <h3><a href="https://github.com/yi-pai/defi-invariants">defi-invariants</a></h3>
               <p>A public reference of invariants for on-chain systems, covering exchanges, vaults, lending, and oracles, with defensive Foundry-style sketches.</p>
+              <p class="research-note">Sketches, not executable tests</p>
             </article>
           </div>
         </div>
       </section>
 
-      <section class="section section-follow" id="team">
+      <section class="section section-follow" id="about">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="kicker">Remote team</p>
-            <h2>How the remote team works</h2>
-            <p class="section-copy">Balance Star is an independent firm led from Taichung. Reviews happen remotely: people read the same code, leave notes on diffs, and join a call when a design needs a live walkthrough. The photographs are illustrative scenes, not portraits of named staff.</p>
+            <p class="kicker">About</p>
+            <h2>Remote engineering and review</h2>
+            <p class="section-copy">Balance Star is an independent firm led from Taichung by founder and CEO Yi Pai. Work happens remotely: shared code, review notes, and calls when a design needs a walkthrough.</p>
           </div>
           <div class="collab-mosaic">
             <figure class="collab-card feature reveal">
               <picture>
                 <source type="image/webp" srcset="assets/img/collab-call-800.webp 800w, assets/img/collab-call-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 66vw">
-                <img src="assets/img/collab-call.jpg" width="1280" height="720" alt="Illustrative remote video call of engineers reviewing shared Solidity code on one screen." loading="lazy" decoding="async">
+                <img src="assets/img/collab-call.jpg" width="1280" height="720" alt="Remote video call of engineers reviewing shared Solidity code on one screen." loading="lazy" decoding="async">
               </picture>
               <figcaption>Shared code on a remote call</figcaption>
             </figure>
             <figure class="collab-card reveal reveal-delay-1">
               <picture>
                 <source type="image/webp" srcset="assets/img/collab-review-800.webp 800w, assets/img/collab-review-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 34vw">
-                <img src="assets/img/collab-review.jpg" width="1280" height="720" alt="Illustrative night desk scene of an engineer reviewing a code diff while remote teammates appear in a video window." loading="lazy" decoding="async">
+                <img src="assets/img/collab-review.jpg" width="1280" height="720" alt="Engineer reviewing a code diff while remote teammates appear in a video window." loading="lazy" decoding="async">
               </picture>
               <figcaption>Code review from a home desk</figcaption>
             </figure>
             <figure class="collab-card reveal reveal-delay-2">
               <picture>
                 <source type="image/webp" srcset="assets/img/collab-threat-800.webp 800w, assets/img/collab-threat-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 34vw">
-                <img src="assets/img/collab-threat.jpg" width="1280" height="720" alt="Illustrative threat-modeling session with a shared architecture whiteboard and remote collaborators in video windows." loading="lazy" decoding="async">
+                <img src="assets/img/collab-threat.jpg" width="1280" height="720" alt="Threat-modeling session with a shared architecture whiteboard and remote collaborators in video windows." loading="lazy" decoding="async">
               </picture>
               <figcaption>Shared threat-modeling board</figcaption>
             </figure>
           </div>
-        </div>
-      </section>
-
-      <section class="section band" id="headed">
-        <div class="wrap">
-          <div class="section-head reveal">
-            <p class="kicker">02 — Expanding</p>
-            <h2>Areas we are expanding into</h2>
-            <p class="section-copy">These are additional systems the firm is preparing to review. They are not the current core scope.</p>
-          </div>
-          <div class="frontier">
-            <article class="frontier-card lift reveal">
-              <div class="diagram" aria-hidden="true">
-                <svg viewBox="0 0 280 132" fill="none">
-                  <rect x="18" y="18" width="244" height="28" rx="6" stroke="#9db6ff" stroke-opacity="0.7"/>
-                  <rect x="18" y="54" width="244" height="28" rx="6" stroke="#9db6ff" stroke-opacity="0.45"/>
-                  <rect x="18" y="90" width="244" height="28" rx="6" stroke="#e4b56a" stroke-opacity="0.7"/>
-                  <text x="30" y="36" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">L2 execution</text>
-                  <text x="30" y="72" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">Sequencer / batch</text>
-                  <text x="30" y="108" fill="#f0d7a4" font-size="11" font-family="Inter, sans-serif">L1 settlement</text>
-                </svg>
+          <article class="surface identity ceo-card reveal">
+            <div class="identity-copy">
+              <p class="kicker">Founder</p>
+              <h2>Yi Pai</h2>
+              <p class="role-line">Founder &amp; CEO · Taichung, Taiwan</p>
+              <p class="copy">Yi Pai founded Balance Star and leads the firm from Taichung. Public repositories are listed in the Research section and on GitHub.</p>
+              <p class="identity-links">
+                <a data-founder-x href="https://x.com/yi_pai2929">X · @yi_pai2929</a>
+                <a data-founder-github href="https://github.com/yi-pai">GitHub · yi-pai</a>
+              </p>
+            </div>
+            <div class="ceo-gallery">
+              <figure class="ceo-shot ceo-shot-macbook">
+                <picture>
+                  <source type="image/webp" srcset="assets/img/ceo-macbook-640.webp 640w, assets/img/ceo-macbook-960.webp 960w, assets/img/ceo-macbook-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 58px), 880px">
+                  <img src="assets/img/ceo-macbook.jpg" width="1280" height="720" alt="Yi Pai working on a MacBook in a dark, modern office at night." loading="lazy" decoding="async">
+                </picture>
+              </figure>
+              <div class="ceo-support">
+                <figure class="ceo-shot ceo-shot-suit">
+                  <picture>
+                    <source type="image/webp" srcset="assets/img/ceo-suit-432.webp 432w, assets/img/ceo-suit-640.webp 640w, assets/img/ceo-suit-864.webp 864w" sizes="(max-width: 980px) 34vw, 232px">
+                    <img src="assets/img/ceo-suit.jpg" width="864" height="1152" alt="Yi Pai, Founder and CEO of Balance Star, in a navy suit in a modern glass office." loading="lazy" decoding="async">
+                  </picture>
+                </figure>
+                <figure class="ceo-shot ceo-shot-lounge">
+                  <picture>
+                    <source type="image/webp" srcset="assets/img/ceo-lounge-576.webp 576w, assets/img/ceo-lounge-768.webp 768w, assets/img/ceo-lounge-1152.webp 1152w" sizes="(max-width: 980px) 58vw, 232px">
+                    <img src="assets/img/ceo-lounge.jpg" width="1152" height="864" alt="Yi Pai seated in a lounge chair with a MacBook, city lights behind him at dusk." loading="lazy" decoding="async">
+                  </picture>
+                </figure>
               </div>
-              <h3>L2s and rollups</h3>
-              <p>Settlement, sequencing, and the checks that have to hold between L2 execution and L1.</p>
-            </article>
-            <article class="frontier-card lift reveal reveal-delay-1">
-              <div class="diagram" aria-hidden="true">
-                <svg viewBox="0 0 280 132" fill="none">
-                  <rect x="16" y="42" width="78" height="48" rx="8" stroke="#9db6ff"/>
-                  <rect x="186" y="42" width="78" height="48" rx="8" stroke="#9db6ff"/>
-                  <path d="M94 66h92" stroke="#e4b56a" stroke-width="1.6"/>
-                  <path d="M174 58l12 8-12 8" stroke="#e4b56a" stroke-width="1.6"/>
-                  <text x="30" y="70" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">Chain A</text>
-                  <text x="200" y="70" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">Chain B</text>
-                  <text x="108" y="56" fill="#f0d7a4" font-size="10" font-family="Inter, sans-serif">message</text>
-                </svg>
-              </div>
-              <h3>Cross-chain systems</h3>
-              <p>Message passing, custody, and state that has to match on both chains.</p>
-            </article>
-            <article class="frontier-card lift reveal reveal-delay-2">
-              <div class="diagram" aria-hidden="true">
-                <svg viewBox="0 0 280 132" fill="none">
-                  <rect x="22" y="28" width="100" height="76" rx="8" stroke="#9db6ff"/>
-                  <rect x="158" y="28" width="100" height="76" rx="8" stroke="#9db6ff"/>
-                  <text x="40" y="62" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">UserOp</text>
-                  <text x="176" y="62" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">Account</text>
-                  <path d="M122 66h36" stroke="#e4b56a" stroke-width="1.6"/>
-                  <text x="168" y="86" fill="#f0d7a4" font-size="10" font-family="Inter, sans-serif">paymaster</text>
-                </svg>
-              </div>
-              <h3>Account abstraction</h3>
-              <p>Wallets, paymasters, and the permissions around user operations.</p>
-            </article>
-            <article class="frontier-card lift reveal reveal-delay-3">
-              <div class="diagram" aria-hidden="true">
-                <svg viewBox="0 0 280 132" fill="none">
-                  <rect x="18" y="46" width="70" height="40" rx="8" stroke="#9db6ff"/>
-                  <rect x="105" y="46" width="70" height="40" rx="8" stroke="#9db6ff"/>
-                  <rect x="192" y="46" width="70" height="40" rx="8" stroke="#e4b56a"/>
-                  <path d="M88 66h17M175 66h17" stroke="#9db6ff"/>
-                  <text x="32" y="70" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">Circuit</text>
-                  <text x="122" y="70" fill="#d7e4ff" font-size="11" font-family="Inter, sans-serif">Proof</text>
-                  <text x="204" y="70" fill="#f0d7a4" font-size="11" font-family="Inter, sans-serif">Verifier</text>
-                </svg>
-              </div>
-              <h3>Zero-knowledge applications</h3>
-              <p>Proof systems, circuits, and the verifiers that check them.</p>
-            </article>
-          </div>
+            </div>
+          </article>
         </div>
       </section>
 
       <section class="section" id="method">
         <div class="wrap">
           <div class="section-head reveal">
-            <p class="kicker">03 — Method</p>
+            <p class="kicker">03 — How we work</p>
             <h2>How we work</h2>
             <p class="section-copy">We read the design first, write the properties the code has to keep, then test those properties and formally check the critical parts.</p>
           </div>
@@ -395,9 +369,8 @@ function invariant_reservesMatchBalances() public view {
             <figure class="collab-banner reveal">
               <picture>
                 <source type="image/webp" srcset="assets/img/collab-threat-800.webp 800w, assets/img/collab-threat-1280.webp 1280w" sizes="(max-width: 980px) 100vw, 1160px">
-                <img src="assets/img/collab-threat.jpg" width="1280" height="720" alt="Illustrative shared threat-modeling session with an architecture whiteboard and remote collaborators on video." loading="lazy" decoding="async">
+                <img src="assets/img/collab-threat.jpg" width="1280" height="720" alt="Shared threat-modeling session with an architecture whiteboard and remote collaborators on video." loading="lazy" decoding="async">
               </picture>
-              <figcaption>Illustrative scene of a shared threat-modeling session.</figcaption>
             </figure>
             <div class="engage surface reveal">
               <div>
@@ -419,116 +392,37 @@ function invariant_reservesMatchBalances() public view {
         <div class="wrap">
           <div class="section-head reveal">
             <p class="kicker">04 — Careers</p>
-            <h2>Two remote roles</h2>
-            <p class="section-copy">Both roles are fully remote. Pay is annual, in USD.</p>
+            <h2>We're hiring remote engineers.</h2>
           </div>
-          <div class="roles">
-            <article class="surface lift role reveal">
-              <div class="role-body">
-                <p class="kicker">Remote · annual USD</p>
+          <div class="role-rows">
+            <article class="surface role-row reveal">
+              <div>
                 <h3>Protocol Engineer</h3>
-                <p class="pay">$150,000–$240,000 <span>per year · fully remote</span></p>
-                <p class="copy">Design and review protocol accounting for exchanges, vaults, lending markets, and oracles. The role has room to grow into newer settlement, messaging, wallet, and proof systems.</p>
-                <div class="role-block">
-                  <h4>A typical day</h4>
-                  <ul>
-                    <li>Read the contracts and design notes for the system under review.</li>
-                    <li>Write Foundry tests for the accounting paths that move value.</li>
-                    <li>Leave review notes on a diff, then join a call if the design needs a walkthrough.</li>
-                  </ul>
-                </div>
-                <a class="btn btn-primary" href="/careers/screen/protocol-engineer">Apply</a>
+                <p>$150,000–$240,000 · fully remote</p>
               </div>
+              <a class="btn btn-primary" href="/careers/screen/protocol-engineer">Apply</a>
             </article>
-            <article class="surface lift role reveal reveal-delay-1">
-              <div class="role-body">
-                <p class="kicker">Remote · annual USD</p>
+            <article class="surface role-row reveal reveal-delay-1">
+              <div>
                 <h3>Security Researcher</h3>
-                <p class="pay">$140,000–$230,000 <span>per year · fully remote</span></p>
-                <p class="copy">Review on-chain systems by hand, then support that reading with tests, fuzzing, invariants, and formal checks.</p>
-                <div class="role-block">
-                  <h4>A typical day</h4>
-                  <ul>
-                    <li>Trace how tokens, prices, and permissions move through the contracts.</li>
-                    <li>Check the paths that could break accounting, freshness, or solvency.</li>
-                    <li>Write a finding with the steps needed to reproduce it.</li>
-                  </ul>
-                </div>
-                <a class="btn btn-primary" href="/careers/screen/security-researcher">Apply</a>
+                <p>$140,000–$230,000 · fully remote</p>
               </div>
+              <a class="btn btn-primary" href="/careers/screen/security-researcher">Apply</a>
             </article>
           </div>
-          <div class="practice surface reveal">
-            <div>
-              <p class="kicker">Working here</p>
-              <h3>Remote work, written review</h3>
-              <p class="section-copy">Yi Pai is Founder and CEO and leads the firm from Taichung. The two open roles are fully remote. Most collaboration is async: code, notes, and written findings. Calls are used when a design needs a live walkthrough.</p>
-            </div>
-            <ul class="practice-list">
-              <li><strong>Tools.</strong> Manual review, Foundry tests, fuzzing, invariants, and formal checks of selected properties.</li>
-              <li><strong>Hiring steps.</strong> Apply on the careers page and complete the written screening for the role. Further interview steps are confirmed with each candidate by email.</li>
-              <li><strong>Who is named here.</strong> The public site currently names Yi Pai, Founder and CEO.</li>
-            </ul>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-follow" id="founder">
-        <div class="wrap">
-          <article class="surface identity ceo-card reveal">
-            <div class="identity-copy">
-              <p class="kicker">05 — CEO</p>
-              <h2>Yi Pai</h2>
-              <p class="role-line">Founder &amp; CEO · Taichung, Taiwan</p>
-              <p class="copy">Yi Pai founded Balance Star and leads the firm from Taichung. Public repositories are listed in the Research section and on GitHub.</p>
-              <p class="identity-links">
-                <a data-founder-x href="https://x.com/yi_pai2929">X · @yi_pai2929</a>
-                <a data-founder-github href="https://github.com/yi-pai">GitHub · yi-pai</a>
-              </p>
-            </div>
-            <div class="ceo-gallery">
-              <figure class="ceo-shot ceo-shot-macbook">
-                <picture>
-                  <source type="image/webp" srcset="assets/img/ceo-macbook-640.webp 640w, assets/img/ceo-macbook-960.webp 960w, assets/img/ceo-macbook-1280.webp 1280w" sizes="(max-width: 980px) calc(100vw - 58px), 880px">
-                  <img src="assets/img/ceo-macbook.jpg" width="1280" height="720" alt="Yi Pai working on a MacBook in a dark, modern office at night." loading="lazy" decoding="async">
-                </picture>
-              </figure>
-              <div class="ceo-support">
-                <figure class="ceo-shot ceo-shot-suit">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/ceo-suit-432.webp 432w, assets/img/ceo-suit-640.webp 640w, assets/img/ceo-suit-864.webp 864w" sizes="(max-width: 980px) 34vw, 232px">
-                    <img src="assets/img/ceo-suit.jpg" width="864" height="1152" alt="Yi Pai, Founder and CEO of Balance Star, in a navy suit in a modern glass office." loading="lazy" decoding="async">
-                  </picture>
-                </figure>
-                <figure class="ceo-shot ceo-shot-lounge">
-                  <picture>
-                    <source type="image/webp" srcset="assets/img/ceo-lounge-576.webp 576w, assets/img/ceo-lounge-768.webp 768w, assets/img/ceo-lounge-1152.webp 1152w" sizes="(max-width: 980px) 58vw, 232px">
-                    <img src="assets/img/ceo-lounge.jpg" width="1152" height="864" alt="Yi Pai seated in a lounge chair with a MacBook, city lights behind him at dusk." loading="lazy" decoding="async">
-                  </picture>
-                </figure>
-              </div>
-            </div>
-          </article>
         </div>
       </section>
 
       <section class="section band" id="contact">
         <div class="wrap contact-panel">
           <div class="reveal">
-            <p class="kicker">06 — Contact</p>
-            <h2>Contact</h2>
-            <p class="section-copy">Use the careers page to apply. For engineering or security questions, write to Yi Pai on X.</p>
+            <p class="kicker">05 — Contact</p>
+            <h2>Start a project</h2>
+            <p class="section-copy">Tell us what you're building or what you need audited.</p>
             <div class="contact-actions">
-              <a class="btn btn-primary" href="/careers">Apply for a role</a>
-              <a class="btn btn-on-dark" data-contact href="https://x.com/yi_pai2929">Message @yi_pai2929 on X</a>
+              <a class="btn btn-primary" data-contact href="https://x.com/yi_pai2929">Contact Yi Pai on X</a>
             </div>
           </div>
-          <aside class="contact-aside reveal reveal-delay-1">
-            <p class="kicker">Hiring mail</p>
-            <p>Official hiring mail comes only from an @balance-star.com address. Applications themselves go through the careers page.</p>
-            <p class="kicker contact-kicker">X</p>
-            <p>Yi Pai: <a data-contact href="https://x.com/yi_pai2929">@yi_pai2929</a></p>
-          </aside>
         </div>
       </section>
     </main>
@@ -540,7 +434,6 @@ function invariant_reservesMatchBalances() public view {
           <span>Taichung, Taiwan</span>
           <a class="invite-entry" href="/interview">Interview invitation</a>
         </div>
-        <p class="credits">Collaboration photographs are illustrative atmosphere and are not portraits of named staff.</p>
       </div>
     </footer>
 
