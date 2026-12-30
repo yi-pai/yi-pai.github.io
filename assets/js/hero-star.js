@@ -249,14 +249,14 @@ export async function mountHeroStar() {
     depthWrite: true
   });
   const cubes = [
-    { size: 0.34, radius: 2.28, speed: 0.1, phase: 0.35, y: 0.22, tumble: 0.32 },
-    { size: 0.2, radius: 2.05, speed: -0.15, phase: 1.65, y: 0.78, tumble: 0.5 },
-    { size: 0.14, radius: 1.86, speed: 0.2, phase: 2.55, y: -0.52, tumble: 0.68 },
-    { size: 0.28, radius: 2.34, speed: -0.08, phase: 3.45, y: -0.86, tumble: 0.26 },
-    { size: 0.11, radius: 1.64, speed: 0.26, phase: 4.35, y: 0.4, tumble: 0.86 },
-    { size: 0.16, radius: 2.14, speed: 0.13, phase: 5.15, y: 0.94, tumble: 0.42 },
-    { size: 0.1, radius: 2.42, speed: -0.18, phase: 0.85, y: -0.18, tumble: 0.78 },
-    { size: 0.13, radius: 1.96, speed: 0.16, phase: 3.85, y: -0.98, tumble: 0.58 }
+    { size: 0.32, radius: 2.12, speed: 0.1, phase: 0.35, y: 0.22, tumble: 0.32 },
+    { size: 0.18, radius: 1.92, speed: -0.15, phase: 1.65, y: 0.72, tumble: 0.5 },
+    { size: 0.13, radius: 1.74, speed: 0.2, phase: 2.55, y: -0.48, tumble: 0.68 },
+    { size: 0.26, radius: 2.16, speed: -0.08, phase: 3.45, y: -0.8, tumble: 0.26 },
+    { size: 0.11, radius: 1.56, speed: 0.26, phase: 4.35, y: 0.38, tumble: 0.86 },
+    { size: 0.15, radius: 1.98, speed: 0.13, phase: 5.15, y: 0.88, tumble: 0.42 },
+    { size: 0.1, radius: 2.2, speed: -0.18, phase: 0.85, y: -0.16, tumble: 0.78 },
+    { size: 0.12, radius: 1.84, speed: 0.16, phase: 3.85, y: -0.9, tumble: 0.58 }
   ].map((spec) => {
     const mesh = new THREE.Mesh(new THREE.BoxGeometry(spec.size, spec.size, spec.size), cubeMat.clone());
     const edge = new THREE.LineSegments(
@@ -332,8 +332,8 @@ export async function mountHeroStar() {
     camera.updateProjectionMatrix();
     const compact = window.innerWidth < 980;
     camera.position.z = compact ? 7.15 : 6.85;
-    starGroup.position.set(compact ? 0.12 : 1.18, compact ? 0.04 : 0.02, 0);
-    starGroup.userData.baseScale = compact ? 0.86 : 0.86;
+    starGroup.position.set(compact ? 0.12 : 1.42, compact ? 0.04 : 0.02, 0);
+    starGroup.userData.baseScale = compact ? 0.86 : 0.8;
   };
 
   const setRunning = (next) => {
