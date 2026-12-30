@@ -35,16 +35,16 @@
       heroMedia.style.setProperty("--py", shift.toFixed(2) + "px");
     }, { passive: true });
   }
-  if (heroMedia && document.querySelector(".hero-star")) {
-    var loadHeroStar = function () {
-      import("./hero-star.js").then(function (mod) {
-        mod.mountHeroStar();
+  if (heroMedia && document.querySelector(".hero-fx") && !reduce) {
+    var loadHeroFx = function () {
+      import("./hero-fx.js").then(function (mod) {
+        mod.mountHeroFx();
       }).catch(function () {});
     };
     if ("requestIdleCallback" in window) {
-      window.requestIdleCallback(loadHeroStar, { timeout: 700 });
+      window.requestIdleCallback(loadHeroFx, { timeout: 700 });
     } else {
-      window.setTimeout(loadHeroStar, 120);
+      window.setTimeout(loadHeroFx, 120);
     }
   }
 
