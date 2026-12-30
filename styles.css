@@ -242,6 +242,10 @@ body.home .site-header.is-solid {
 }
 .hero-fx { opacity: 0; transition: opacity 800ms var(--ease); }
 .hero-media.is-live .hero-fx { opacity: 1; }
+.hero-art { transition: opacity 700ms var(--ease); }
+.hero-media.is-3d { animation: none; }
+.hero-media.is-3d .hero-art { opacity: 0; animation: none; }
+.hero-media.is-3d .hero-shimmer { opacity: 0; animation: none; }
 .hero-shimmer {
   background: linear-gradient(115deg, transparent 36%, rgba(255, 255, 255, 0.1) 50%, transparent 64%);
   mix-blend-mode: screen;
